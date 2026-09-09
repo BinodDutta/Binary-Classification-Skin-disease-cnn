@@ -1,0 +1,10 @@
+{
+  "Benign": {
+    "title": "Benign Lesion",
+    "description": "Likely non-cancerous. Watch for: sudden growth, new colors, irregular or blurred borders, itching, bleeding, crusting, tenderness, or a raised/bumpy texture change. Do routine skin checks and see a dermatologist yearly. Not a medical diagnosis."
+  },
+  "Malignant": {
+    "title": "Potentially Malignant Lesion",
+    "description": "May be cancerous. Watch for: asymmetry, ragged or notched borders, multiple colors, size over 6mm, rapid growth, itching, bleeding, oozing, or a sore that won't heal. See a dermatologist as soon as possible. Not a medical diagnosis."
+  }
+}

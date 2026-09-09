@@ -1,0 +1,9 @@
+pandas
+Pillow
+pennylane==0.45.1
+pennylane-lightning==0.45.0
+joblib==1.6.0
+scikit-learn==1.6.1
+fastapi
+uvicorn[standard]
+python-multipart
